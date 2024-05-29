@@ -9,13 +9,13 @@ your name and email address and comment below.
   (@sadamov)
 - Kasper Hintz, [kah@dmi.dk](mailto:kah@dmi.dk) (@khintz)
 - Simon Kamuk Christiansen, [skc@dmi.dk](mailto:skc@dmi.dk) (@SKamuk)
+- Joel Oskarsson, [joel.oskarsson@liu.se](mailto:joel.oskarsson@liu.se) (@joeloskarsson)
 
 ## Table of Contents
 
-- [v0.2.0](https://docs.google.com/document/d/1csgMjyuE1Up2m262e-N7qMPmNJ-zHLguGyrgvnjTuBE/edit#heading=h.o1n24y7qhfro)
-- [v0.3.0](https://docs.google.com/document/d/1csgMjyuE1Up2m262e-N7qMPmNJ-zHLguGyrgvnjTuBE/edit#heading=h.xo7g026jx3pe)
-- [Other
-  Issues](https://docs.google.com/document/d/1csgMjyuE1Up2m262e-N7qMPmNJ-zHLguGyrgvnjTuBE/edit#heading=h.wsu1agp6sud8)
+- [v0.2.0](#v020)
+- [v0.3.0](#v030)
+- [Other Issues](#other-issues)
 
 **Legend:** completed, ongoing
 
