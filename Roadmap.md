@@ -193,3 +193,19 @@ the graph architecture used.
   - [https://github.com/joeloskarsson/neural-lam/issues/18](https://github.com/joeloskarsson/neural-lam/issues/18)
   - [https://github.com/joeloskarsson/neural-lam/issues/20](https://github.com/joeloskarsson/neural-lam/issues/20)
   - [https://github.com/joeloskarsson/neural-lam/issues/21](https://github.com/joeloskarsson/neural-lam/issues/21)
+
+### Model class hierarchy refactoring
+
+- **What:** Refactor the model class hierarchy to be more understandable and easier to extend with new models.
+- **Why:** Currently the model class hierarchy is confusing and not very modular. Most things are handled by `ARModel`, rather than responsibilities being split up into logical components.
+- **Who:** joeloskarsson
+- **Issue:** https://github.com/mllam/neural-lam/issues/49
+
+### Structured documentation
+
+- **What:** Set up a more robust and structured documentation solution
+- **Why:** As Neural-LAM grows and we make changes to it there is an increasing need for documentation. Already now the README is quite long, and some things are not that easy to find in it.
+- **Who:** joeloskarsson (?)
+- **Issue:** https://github.com/mllam/neural-lam/issues/61
+- **Relevant code:**
+  - https://github.com/mllam/neural-lam/blob/main/docs/notebooks/create_reduced_meps_dataset.ipynb
