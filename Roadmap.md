@@ -163,8 +163,8 @@ the graph architecture used.
   probabilistic models.
 - **Why:** Ensemble forecasting is valuable, need uncertainty in predictions.
 - **Who:** joeloskarsson
-- **Relevant code:** In private repository atm. It needs some clean-up before
-  merging, but contact Joel if you want to have a look.
+- **Issue:** https://github.com/mllam/neural-lam/issues/62
+- **Relevant code:** https://github.com/mllam/neural-lam/tree/prob_model_lam
 
 ### Global Forecasting
 
@@ -176,8 +176,8 @@ the graph architecture used.
   models both in a LAM and global setting it would be nice to allow also for
   global forecasting using the same codebase.
 - **Who:** joeloskarsson
-- **Relevant code:** In private repository atm. It needs some clean-up before
-  merging, but contact Joel if you want to have a look.
+- **Issue:** https://github.com/mllam/neural-lam/issues/63
+- **Relevant code:** https://github.com/mllam/neural-lam/tree/prob_model_global
 
 ### Simplified Plotting for Atmospheric Case Studies
 
