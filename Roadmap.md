@@ -209,3 +209,13 @@ the graph architecture used.
 - **Issue:** https://github.com/mllam/neural-lam/issues/61
 - **Relevant code:**
   - https://github.com/mllam/neural-lam/blob/main/docs/notebooks/create_reduced_meps_dataset.ipynb
+
+### General scripts for creating forcing and static features
+- **What:** Generalize scripts for pre-computing forcing and static features
+- **Why:** Currently this is specific for the MEPS area
+- **Who:** sadamov, TomasLandelius
+- **Issue:** https://github.com/mllam/neural-lam/issues/34
+- **Relevant code:**
+  - https://github.com/mllam/neural-lam/tree/feature_calculate_forcings
+  - https://github.com/mllam/neural-lam/issues/34
+  - https://github.com/mllam/neural-lam/pull/57
