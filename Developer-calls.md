@@ -9,3 +9,4 @@
 4. Is there a need for some more defined roles around the Neural-LAM codebase (e.g. "maintainers", "core developers"). And if so, who should have these roles?
 5. What do we require for merging PRs? An ok from one or multiple such "maintainers"?
 6. AOB
+   - next meeting 1400 CEST 5 august 2024
