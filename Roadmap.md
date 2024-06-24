@@ -132,6 +132,7 @@ the graph architecture used.
 - **Who:** leifdenby, …
 - **Issues:** [Separate MLP for encoding boundary input to hidden
   representation](https://trello.com/c/rNWYoBGQ/19-separate-mlp-for-encoding-boundary-input-to-hidden-representation)
+   - https://github.com/mllam/neural-lam/issues/4
 - **Relevant code:**
   [https://github.com/mllam/weather-model-graphs](https://github.com/mllam/weather-model-graphs)
   - external tool for creating, visualising and writing graphs for data-driven
