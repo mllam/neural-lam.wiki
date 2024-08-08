@@ -220,3 +220,11 @@ the graph architecture used.
   - https://github.com/mllam/neural-lam/tree/feature_calculate_forcings
   - https://github.com/mllam/neural-lam/issues/34
   - https://github.com/mllam/neural-lam/pull/57
+
+### Upgrade to Numpy 2 compatability
+
+- **What:** Currently the codebase is not compatible with numpy 2, and we have capped the numpy dependency to < 2.0.0. The code should be upgraded to be compatible with the latest numpy version.
+- **Why:** It is good to keep up with new releases of numpy to benefit from any updates. Numpy 2 will also become the new standard, so it is a good idea to keep up to date.
+- **Who:** 
+- **Issues:** 
+  - https://github.com/mllam/neural-lam/issues/67
