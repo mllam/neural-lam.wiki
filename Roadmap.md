@@ -103,7 +103,6 @@ new functionality.
 - **Why:** It is good to keep up with new releases of numpy to benefit from any updates. Numpy 2 will also become the new standard, so it is a good idea to keep up to date.
 - **Who:** sadamov 
 - **Issues:** https://github.com/mllam/neural-lam/issues/67 
-  - https://github.com/mllam/neural-lam/issues/67
 
 ## v0.3.0
 
