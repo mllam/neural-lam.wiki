@@ -37,13 +37,13 @@ new functionality.
 
 ### Add PR Template
 
-- [ ] **What:** Ensure that we know for each contribution what the changes are.
+- [x] **What:** Ensure that we know for each contribution what the changes are.
     - **Why:** Having a template will ensure clarity.
     - **Who:** leifdenby
 
 ### Turn Repository Fully into Package
 
-- [ ] **What:** Move all `*.py` into `neulam_lam` folder, replace absolute imports
+- [x] **What:** Move all `*.py` into `neulam_lam` folder, replace absolute imports
   by relative.
     - **Why:** All files in source folder enable installation of code as package
       (this is how Python packages are organized). Absolute imports should not be
@@ -53,7 +53,7 @@ new functionality.
 
 ### Simplify Pre-commit Configuration and CI/CD Use
 
-- [ ] **What:** Pin linter versions in pre-commit config, use GitHub action for
+- [x] **What:** Pin linter versions in pre-commit config, use GitHub action for
   running pre-commit.
     - **Why:** Without pinning versions, we rely on each user installing the correct
       version manually. CI/CD setup currently is less maintainable because we
@@ -65,7 +65,7 @@ new functionality.
 
 ### Replace `neural_lam/constants.py` with YAML-config File
 
-- [ ] **What:** Currently `constants.py` is referenced many places in the code, but
+- [x] **What:** Currently `constants.py` is referenced many places in the code, but
   the definitions in here are actually specific to the dataset. We should
   generalize this so that constants can be defined for each dataset.
     - **Why:** Want to be tied.
@@ -75,7 +75,7 @@ new functionality.
 
 ### Add Tests for `WeatherDataset(pytorch.Dataset)`
 
-- [ ] **What:** Add test that ensures `WeatherDataset` can be initiated and that
+- [x] **What:** Add test that ensures `WeatherDataset` can be initiated and that
   return items have the correct shape.
     - **Why:** Currently the way that `WeatherDataset` is stored and what is
       returned is written in comments, but that doesn't check execution.
@@ -87,7 +87,7 @@ new functionality.
 
 ### Handle Package Dependencies in `pyproject.toml` Instead of `requirements.txt`
 
-- [ ] **What:** Put all dependencies in `pyproject.toml` with pdm and sync
+- [x] **What:** Put all dependencies in `pyproject.toml` with pdm and sync
   `pyproject.toml` to `requirements.txt` for pip-based installs.
     - **Why:** Handling dependencies by manually keeping `requirements.txt` updated
       is a tedious and error-prone task. `requirements.txt` don't fully describe a
