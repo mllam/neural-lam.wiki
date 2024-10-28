@@ -51,9 +51,8 @@ the graph architecture used.
       connections this code needs modularising. This is what `weather-model-graphs`
       sets out to achieve (by refactoring the current graph-generation code in
       neural-lam).
-    - **Who:** leifdenby, …
-    - **Issues:** [Separate MLP for encoding boundary input to hidden
-      representation](https://trello.com/c/rNWYoBGQ/19-separate-mlp-for-encoding-boundary-input-to-hidden-representation)
+    - **Who:** leifdenby, joeloskarsson
+    - **Issues:** 
         - https://github.com/mllam/neural-lam/issues/4
     - **Relevant code:**
       [https://github.com/mllam/weather-model-graphs](https://github.com/mllam/weather-model-graphs)
