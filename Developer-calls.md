@@ -1,8 +1,14 @@
+# 2024-11-18 13:00-14:00 CET
+
+Link: https://liu-se.zoom.us/j/62128717764?pwd=QnYyRVFOeEtQZHJGSEpHUlJBcTlNZz09
+
+Proposed roadmap changes to any mllam repo should be added to https://docs.google.com/spreadsheets/d/1Q94qpVXeQhywaTuMDrNunIkWJJ_oA4oJ0XXmlEBG_Hc/edit?usp=sharing ahead of meeting.
+
 # 2024-08-05
 
 Next meeting will be 1400 CEST on https://liu-se.zoom.us/j/62128717764?pwd=QnYyRVFOeEtQZHJGSEpHUlJBcTlNZz09
 
-
+* Brief discussion between atendees. No noteworthy changes decided.
 
 # 2024-06-24
 
