@@ -1,12 +1,5 @@
 # Neural-lam Roadmap
 
-## Table of Contents
-
-- [v0.3.0](#v030)
-- [Other Issues](#other-issues)
-
-**Legend:** completed, ongoing
-
 ## v0.3.0
 
 **Aim:** Training based on general zarr-datasets with ability to experiment with
