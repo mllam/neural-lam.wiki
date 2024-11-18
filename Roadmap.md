@@ -43,7 +43,7 @@ the graph architecture used.
 
 ### Generalise Graph-construction to Allow Creation of Novel Graphs on Arbitrary LAM Domains
 
-- [ ] **What:** Make it easier to experiment with graph construction that works on
+- [x] **What:** Make it easier to experiment with graph construction that works on
   multiple input datasets.
     - **Why:** The current graph construction code in neural-lam has two types of
       graph architecture that can be created ("hierarchical" and GraphCast-LAM), but
@@ -59,7 +59,44 @@ the graph architecture used.
     - external tool for creating, visualising and writing graphs for data-driven
       weather models
 
-## Other Issues
+
+## v0.4.0
+
+### Structured documentation
+
+- [ ] **What:** Set up a more robust and structured documentation solution
+    - **Why:** As Neural-LAM grows and we make changes to it there is an increasing need for documentation. Already now the README is quite long, and some things are not that easy to find in it.
+    - **Who:** @joeloskarsson, help wanted
+    - **Reviewers:** joeloskarsson, sadamov
+    - **Issue:** https://github.com/mllam/neural-lam/issues/61
+    - **Relevant code:**
+        - https://github.com/mllam/neural-lam/blob/main/docs/notebooks/create_reduced_meps_dataset.ipynb
+
+- [ ] **What:** "Hello-world" example of complete data pre-processing, model training and evaluation
+    - **Why:** There are quite a few steps to get started with training a model. Once the documentation is in place it would be really useful to write one complete example covering data pre-processing, graph construction, model training and model evaluation.
+    - **Who:** sadamov
+    - **Issues:** 
+        - https://github.com/mllam/neural-lam/issues/69
+
+- [ ] **What:** Hard-constrain outputs for variables not taking values in all of $\mathbb{R}$.
+    - **Why:** Variables like relative humidity take values in $[0,1]$ and total precipitation can not be negative. The neural network can technically output anything right now. These constraints should be ensured.
+    - **Who:** simonkamuk
+   - **Reviewers:** joeloskarsson, sadamov
+    - **Issues:** 
+        - https://github.com/mllam/neural-lam/issues/19
+
+- [ ] **What:** Separate interior state and boundary forcing to only predict state
+    - **Why:** Establish a clear separation of the state in the interior region and the boundary forcing coming from outside the limited area. Do not waste computations on producing predictions for boundary that are never used.
+    - **Who:** joeloskarsson
+    - **Issues:** 
+        - https://github.com/mllam/neural-lam/issues/19
+
+- [ ] **What:** Data loading from separate dataset for boundary
+    - **Why:** We want to have different options for where to get the boundary forcing from. Also this boundary forcing data should use the datastore format.
+    - **Who:** sadamov, leifdenby
+    - **Issues:** 
+        - TBA
+
 
 ### Improved Support for Multi GPU Training
 
@@ -73,9 +110,21 @@ the graph architecture used.
     - **Who:** sadamov
     - **Issues:** 
         - [https://github.com/joeloskarsson/neural-lam/pull/26](https://github.com/joeloskarsson/neural-lam/pull/26)
+    - Related, but separate issues:
         - [https://github.com/joeloskarsson/neural-lam/pull/22](https://github.com/joeloskarsson/neural-lam/pull/22)
         - [https://github.com/joeloskarsson/neural-lam/pull/16](https://github.com/joeloskarsson/neural-lam/pull/16)
         - [https://github.com/joeloskarsson/neural-lam/pull/17](https://github.com/joeloskarsson/neural-lam/pull/17)
+
+## v0.5.0
+
+- [ ] **What:** Perform standardization of data on GPU rather than CPU
+    - **Why:** Performing the standardization requires entry-wise sums and multiplications of the exact type that GPUs are suitable for. Doing this is slow on CPU. It would be good to move these computations to GPU to reduce the overhead of the data loading.
+    - **Who:** sadamov
+    - **Issues:** 
+        - https://github.com/mllam/neural-lam/issues/25
+
+
+## Other Issues
 
 ### Probabilistic Model
 
@@ -121,23 +170,4 @@ the graph architecture used.
     - **Why:** Currently the model class hierarchy is confusing and not very modular. Most things are handled by `ARModel`, rather than responsibilities being split up into logical components.
     - **Who:** joeloskarsson
     - **Issue:** https://github.com/mllam/neural-lam/issues/49
-
-### Structured documentation
-
-- [ ] **What:** Set up a more robust and structured documentation solution
-    - **Why:** As Neural-LAM grows and we make changes to it there is an increasing need for documentation. Already now the README is quite long, and some things are not that easy to find in it.
-    - **Who:** joeloskarsson (?)
-    - **Issue:** https://github.com/mllam/neural-lam/issues/61
-    - **Relevant code:**
-        - https://github.com/mllam/neural-lam/blob/main/docs/notebooks/create_reduced_meps_dataset.ipynb
-
-### General scripts for creating forcing and static features
-- [ ] **What:** Generalize scripts for pre-computing forcing and static features
-    - **Why:** Currently this is specific for the MEPS area
-    - **Who:** sadamov, TomasLandelius
-    - **Issue:** https://github.com/mllam/neural-lam/issues/34
-    - **Relevant code:**
-        - https://github.com/mllam/neural-lam/tree/feature_calculate_forcings
-        - https://github.com/mllam/neural-lam/issues/34
-        - https://github.com/mllam/neural-lam/pull/57
 
