@@ -2,7 +2,15 @@
 
 Link: https://liu-se.zoom.us/j/62128717764?pwd=QnYyRVFOeEtQZHJGSEpHUlJBcTlNZz09
 
-Proposed roadmap changes to any mllam repo should be added to https://docs.google.com/spreadsheets/d/1Q94qpVXeQhywaTuMDrNunIkWJJ_oA4oJ0XXmlEBG_Hc/edit?usp=sharing ahead of meeting.
+All roadmap changes decided on and discussions can be found in https://docs.google.com/spreadsheets/d/1Q94qpVXeQhywaTuMDrNunIkWJJ_oA4oJ0XXmlEBG_Hc/edit?usp=sharing . Listing only some major points here:
+* We will aim for more frequent releases of new versions going forward. To facilitate this we will make sure to have these dev meetings every month.
+* Dev meetings will happen every 4th week, at the same time as today. This means that the next one will be on December 16, 13:00-14:00 CET (add to  your calendar as recurring, every 4th week :slightly_smiling_face:)
+  * Meeting link will be https://liu-se.zoom.us/j/62128717764?pwd=QnYyRVFOeEtQZHJGSEpHUlJBcTlNZz09
+  * I will also post reminders here on slack
+* Review policies:
+  * When planned change is added to roadmap people can write up their name as reviewer. Then that person should approve of change before merging.
+  * We are not updating the roadmaps with the entries and reviewers from the meeting document above. If there is a roadmap entry where you want to be added as reviewer let us know by replying to this message on slack.
+  * Apart from reviewers listed in roadmap we only require one approving review before merge.
 
 # 2024-08-05
 
