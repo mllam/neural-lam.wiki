@@ -1,15 +1,4 @@
-# Neural-lam Roadmap Proposal
-
-This roadmap is in rapid development. If you have carried out development on
-neural-lam and would like to contribute to a common community fork, please add
-your name and email address and comment below.
-
-- Leif Denby, [lcd@dmi.dk](mailto:lcd@dmi.dk) (@leifdenby github)
-- Simon Adamov, [simon.adamov@meteoswiss.ch](mailto:simon.adamov@meteoswiss.ch)
-  (@sadamov)
-- Kasper Hintz, [kah@dmi.dk](mailto:kah@dmi.dk) (@khintz)
-- Simon Kamuk Christiansen, [skc@dmi.dk](mailto:skc@dmi.dk) (@SKamuk)
-- Joel Oskarsson, [joel.oskarsson@liu.se](mailto:joel.oskarsson@liu.se) (@joeloskarsson)
+# Neural-lam Roadmap
 
 ## Table of Contents
 
