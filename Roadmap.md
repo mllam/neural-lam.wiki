@@ -7,7 +7,7 @@ the graph architecture used.
 
 ### Reading Training Data from Zarr-files
 
-- [ ] **What:** Replace npy-file based training datasets of v0.1.0 neural-lam and
+- [x] **What:** Replace npy-file based training datasets of v0.1.0 neural-lam and
   dataset-specific things stored in `neural_lam/constants.py` with zarr-based
   datasets that are self-contained. Should we completely replace the existing
   `WeatherDataset`? I would prefer making a class for say `NumpyWeatherDataset`.
