@@ -1,3 +1,33 @@
+# 2024-01-13 13:00-14:00 CET
+Present: JO , SA, HS, SKC, SW and LCD
+
+Agenda
+
+-   Organising, where to host roadmaps:
+    -   In future we will use github milestones to track upcoming milestones rather than separate issues/wiki with roadmap details
+        -   Deprecate neural-lam wiki with roadmap, point to milestones on repo
+        -   Remove mllam-data-prep and weather-model-graphs issues that served to host roadmaps before
+-   Next releases,
+    -   Neural-lam:
+        -   v0.3.0: waiting for tests to pass, then @leifdenby will release
+        -   v0.4.0: already decided what will be part of this release
+        -   v0.5.0:
+            -   writing zarr-based output for neural-lam added to roadmap [https://github.com/mllam/neural-lam/issues/89](https://github.com/mllam/neural-lam/issues/89)
+        -   v0.6.0: 
+            -   Not planned for now
+    -   mllam-data-prep:
+        -   existing planned releases (v0.6.0 and v0.7.0) will remain unchanged
+    -   weather-model-graphs:
+        -   v0.3.0 will be next release
+        -   Mathias at DMI will attempt to fix bug [https://github.com/mllam/weather-model-graphs/issues/33](https://github.com/mllam/weather-model-graphs/issues/33) and will create patch release v0.2.1 if successful before work for planned v0.3.0 is complete
+-   Patch updates (bugfixes only):
+    -   Issues/PRs don’t need to go on roadmap (Github milestones)
+    -   Patch releases coordinate on slack
+-   On testing
+    -   Currently the tests take a long time to execute, JO thinks this is because the test dataset is too big
+        -   Plan is to reduce size of DANRA by cropping to say a domain around Copenhagen. Once this new data is ready then using these smaller datasets can go in on the next release planned.
+        -   Could in future look into caching tests, SKC has experimented with that before
+        -   Could also group tests in future by only running the longest-running tests
 # 2024-11-18 13:00-14:00 CET
 
 Link: https://liu-se.zoom.us/j/62128717764?pwd=QnYyRVFOeEtQZHJGSEpHUlJBcTlNZz09
