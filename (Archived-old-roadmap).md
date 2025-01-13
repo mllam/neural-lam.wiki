@@ -1,4 +1,7 @@
-# Neural-lam Roadmap
+# NOTE: The roadmap has been moved to https://github.com/mllam/neural-lam/milestones
+In the developer calls it has been decided to switch from this roadmap to using the github milestones. Please see https://github.com/mllam/neural-lam/milestones for the up to date roadmap.
+
+# (Deprecated and outdated) Neural-lam Roadmap
 
 ## v0.3.0
 
