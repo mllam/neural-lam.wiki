@@ -25,14 +25,12 @@ Here is a list of projects we think are interesting and can be managed within th
 
 Neural-LAM supports already a variety of graphs like multi-scale and hierarchical graphs in rectangular and triangular arrangements. The training data might however be on a different grid, which can lead to non-optimal alignments of the neural network architectural grid and the data grid. The challenge is to explore and implement a methodology that can create well-balanced neural network grids based on different data structures, from irregularly structured atmospheric model output to sparse ship-observations.
 
-Related issues: [#164](https://github.com/mllam/neural-lam/issues/164), [weather-model-graphs](https://github.com/mllam/weather-model-graphs/issues)
-
 - **Skills**: Shell, Python, familiarity with [PyTorch](https://pytorch.org/) is highly beneficial.
 - **Difficulty**: Medium
 - **Project length**: 350 hour
 - **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby)), Joel Oskarson ([@joeloskarsson](https://github.com/joeloskarsson))
 
-Related issues are: 
+Related issues are: [#164](https://github.com/mllam/neural-lam/issues/164), [weather-model-graphs](https://github.com/mllam/weather-model-graphs/issues)
 
 ## 2. Automatic generation of documentation from source code files
 
