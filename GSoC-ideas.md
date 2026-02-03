@@ -1,5 +1,8 @@
 # neural-lam
 
+<img src="
+https://raw.githubusercontent.com/joeloskarsson/neural-lam-dev/refs/heads/extra-figures/figures/overview.png" width="800">
+
 ## About neural-lam and the MLLAM community
 
 MLLAM is a collaborative community dedicated to advancing machine learning applications in weather forecasting, specifically for Limited Area Modeling (LAM). The organization hosts several open-source key repositories, including neural-lam, which focuses on neural weather prediction using graph-based models. Members are from various research institutions and national weather services committed to improve weather forecasting at regional, high-resolution scale.
