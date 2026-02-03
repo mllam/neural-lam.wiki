@@ -23,13 +23,14 @@ Here is a list of projects we think are interesting and can be managed within th
 
 ## 1. Graph generalization
 
-
-Related issues are: 
+Description
 
 - **Skills**: Shell, Python, familiarity with [xarray](xarray.pydata.org), [PyTorch](https://pytorch.org/) are highly beneficial.
 - **Difficulty**: Medium
 - **Project length**: 350 hour
 - **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby)), Joel Oskarson ([@joeloskarsson](https://github.com/joeloskarsson))
+
+Related issues are: 
 
 ## 2. 
 
