@@ -30,3 +30,9 @@ Related issues are:
 - **Difficulty**: Medium
 - **Project length**: 350 hour
 - **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby)), Joel Oskarson ([@joeloskarsson](https://github.com/joeloskarsson))
+
+## 2. 
+
+## 3.
+
+## 4. 
