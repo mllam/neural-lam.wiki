@@ -6,7 +6,7 @@
 MLLAM is a collaborative community dedicated to advancing machine learning applications in weather forecasting, specifically for Limited Area Modeling (LAM). The organization hosts several open-source key repositories, including neural-lam, which focuses on neural weather prediction using graph-based models. Members are from various research institutions and national weather services committed to improve weather forecasting at regional, high-resolution scale.
 
 # Writing the Proposal
-**Deadline to upload proposal at https://summerofcode.withgoogle.com/ is [April 2th 18 UTC](https://developers.google.com/open-source/gsoc/timeline#march_31_-_1800_utc)!**
+**Deadline to upload proposal at https://summerofcode.withgoogle.com/ is [March 31 18:00 UTC](https://developers.google.com/open-source/gsoc/timeline#march_31_-_1800_utc)!**
 
 - Select a project idea (see below) and write a detailed proposal following this [template](https://github.com/python-gsoc/python-gsoc.github.io/blob/master/ApplicationTemplate.md) using Google Docs (in advance!)
 - Plan your prepwork for the community bonding period (eg. a Proof-Of-Concept)
