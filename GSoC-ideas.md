@@ -32,8 +32,35 @@ Description
 
 Related issues are: 
 
-## 2. 
+## 2. Automatic generation of documentation from source code files
 
-## 3.
+One of the challenges for users of the neural-lam codebase is that much of the documentation of different functions and constructs can only be found within the code. The project would strongly benefit from having a separate documentation system set up, where both much of the information currently in the readme could be found, but also a structured presentation of the API. Since much of the codebase contains well-written Python docstrings, it should be possible to use automatic tools to generate documentation pages from these. Such a documentation system should also be integrated in the CI/CD workflow, to be updated when new changes are merged.
 
-## 4. 
+- **Skills**: Shell, Python
+- **Difficulty**: Medium
+- **Project length**: 175 hour
+- **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby)), Joel Oskarson ([@joeloskarsson](https://github.com/joeloskarsson))
+
+Related issues are: https://github.com/mllam/neural-lam/issues/61 https://github.com/mllam/neural-lam/issues/69
+
+## 3. Generalizing to probabilistic forecasting models
+
+The scientific field of neural weather prediction is increasingly moving towards probabilistic model formulations. In these approaches, generative machine learning is used to produce ensemble forecasts representing different possible outcomes. Here the neural-lam codebase has earlier been leveraged in research projects to build such probabilistic models (see e.g. Probabilistic Weather Forecasting with Hierarchical Graph Neural Networks and Diffusion-LAM: Probabilistic Limited Area Weather Forecasting with...). However, these new ideas and models rarely find their way back to the main repository due to the big discrepancy with how the codebase is currently structured. To allow for such probabilistic models, parts of the neural-lam model code would need to be generalized for models that can sample different possible forecasts, rather than just giving a single prediction. This includes changing how forecasts are being produced, visualized and evaluated.
+
+- **Skills**: Python, PyTorch
+- **Difficulty**: Large
+- **Project length**: 350 hour
+- **Potential mentors**: Joel Oskarson ([@joeloskarsson](https://github.com/joeloskarsson)), Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby))
+
+Related issues are: https://github.com/mllam/neural-lam/issues/49 https://github.com/mllam/neural-lam/issues/62
+
+## 4. Global weather forecasting
+
+Neural-lam was mainly designed with regional, limited-area, forecasting in mind, integrating boundary conditions around the region. However, global weather forecasting is really just a special case of this, where the region is the whole earth and there are no boundary conditions. Still, some changes are needed in the codebase in order to make this work frictionless. The major challenge with enabling global forecasting is the need to construct a global graph for the Graph Neural Network models to work on. There are multiple options for this, including writing code for such graph-generation ourselves or building in a connection to suitable third-party libraries.
+
+- **Skills**: Python, PyTorch, PyTorch Geometric and [xarray](xarray.pydata.org) are highly beneficial
+- **Difficulty**: Medium
+- **Project length**: 175 hour
+- **Potential mentors**: Joel Oskarson ([@joeloskarsson](https://github.com/joeloskarsson)), Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby))
+
+Related issues are: https://github.com/mllam/neural-lam/issues/63
