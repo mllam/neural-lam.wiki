@@ -12,7 +12,7 @@ We generally allow the use of AI tools to write, edit and review source code, bu
 
 # Getting started
 If you plan to become a GSoC contributor, we encourage you to
-* contact us early to show your interest in a project idea (join e.g. the `GSoC` slack channel at https://kutt.it/mllam)
+* contact us early to show your interest in a project idea (join e.g. the `GSoC` slack channel at https://kutt.to/mllam)
 * look through the current list of issues and identify one that you want to solve to get familiar with the project. You likely want to choose one that is marked as good-first-issue
 * comment on the issue and request to be assigned to the issue so that we can make sure only one person is working on each issue. If we do not see any progress within 7 days (e.g. by opening a PR and actively engage in the conversation) we might re-assign the issue again.
 * open a pull request and discuss your contributions with the maintainers
