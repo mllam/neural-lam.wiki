@@ -24,7 +24,7 @@ Ways that you have engaged with the mllam community so far. This can include:
 We particularly look for examples showcasing your ability to work collaboratively in the open source project and showing genuine interest in the technical design of the software.
 
 ## Project information
-1. Sub-org name
+1. Project title
 2. Project Abstract
 3. Detailed description
 4. Weekly timeline
