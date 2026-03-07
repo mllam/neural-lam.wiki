@@ -26,7 +26,8 @@ If you plan to become a GSoC contributor, we encourage you to
 - Define milestones for each evaluation phase (i.e. Prototype, Pilot / Final Demo)
 - Plan you weekly work & deliverables (tasking out: high-level goals for each milestone)
 - Describe the acceptance criteria ("Minimum Viable Product" of each phase)
-- Share an early draft and discuss your approach in the group with mentors. We are here to help! 
+- Share an early draft and discuss your approach with mentors. We are here to help!
+  - For questions about the projects, please use the #gsoc-project1/2/3/4 channels on slack rather than directly messaging mentors.
   - To get feedback on such a draft, please submit a link to a google doc with comment permissions in [this form](https://docs.google.com/forms/d/e/1FAIpQLSciGrfW9Q-NptrD5d4GREqQdsV___1WOzMBywKj8NCbM901fA/viewform?usp=sharing&ouid=106814839361720537667).
   - Do not forget to submit your application to the [Google system](https://summerofcode.withgoogle.com/) when ready, some days before the deadline (the server can be overloaded at last minute).
 
