@@ -21,6 +21,7 @@ Ways that you have engaged with the mllam community so far. This can include:
 * Contributions to discussions on slack, PRs, issues.
 * Help reviewing PRs
 * Code contributions
+
 We particularly look for examples showcasing your ability to work collaboratively in the open source project and showing genuine interest in the technical design of the software.
 
 ## Project information
