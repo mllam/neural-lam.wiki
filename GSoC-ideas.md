@@ -5,7 +5,7 @@ https://raw.githubusercontent.com/joeloskarsson/neural-lam-dev/refs/heads/extra-
 
 ## About neural-lam and the MLLAM community
 
-MLLAM is a collaborative community dedicated to advancing machine learning applications in weather forecasting, specifically for Limited Area Modeling (LAM). The organization hosts several open-source key repositories, including neural-lam, which focuses on neural weather prediction using graph-based models. Members are from various research institutions and national weather services committed to improve weather forecasting at regional, high-resolution scale.
+MLLAM is a collaborative community dedicated to advancing machine learning applications in weather forecasting, specifically for Limited Area Modeling (LAM). The organization hosts several key open-source repositories, including neural-lam, which focuses on neural weather prediction using graph-based models. Members are from various research institutions and national weather services committed to improving weather forecasting at regional, high-resolution scale.
 
 ### Policy on the use of AI tooling
 We generally allow the use of AI tools to write, edit and review source code, but each contributor is fully responsible for their code. This means that everyone must understand all the code they contribute, and be able to argue why the design choices made are suitable (no "vibe-coding").
@@ -29,7 +29,7 @@ If you plan to become a GSoC contributor, we encourage you to
 - Select a project idea (see below) and write a detailed proposal (in advance!). Please use [this template](https://github.com/mllam/neural-lam/wiki/GSoC-proposal-template) as a starting point, and check out the [GSoC guide](https://google.github.io/gsocguides/student/writing-a-proposal).
 - Plan your prepwork for the community bonding period (eg. a Proof-Of-Concept)
 - Define milestones for each evaluation phase (i.e. Prototype, Pilot / Final Demo)
-- Plan you weekly work & deliverables (tasking out: high-level goals for each milestone)
+- Plan your weekly work & deliverables (tasking out: high-level goals for each milestone)
 - Describe the acceptance criteria ("Minimum Viable Product" of each phase)
 - Share an early draft and discuss your approach with mentors. We are here to help!
   - For questions about the projects, please use the #gsoc-project1/2/3/4 channels on slack rather than directly messaging mentors.
@@ -47,7 +47,7 @@ Neural-LAM supports already a variety of graphs like multi-scale and hierarchica
 - **Skills**: Shell, Python, familiarity with [PyTorch](https://pytorch.org/) is highly beneficial.
 - **Difficulty**: Medium
 - **Project length**: 350 hour
-- **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby)), Joel Oskarson ([@joeloskarsson](https://github.com/joeloskarsson))
+- **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby)), Joel Oskarsson ([@joeloskarsson](https://github.com/joeloskarsson))
 
 Related issues are: [#164](https://github.com/mllam/neural-lam/issues/164), [weather-model-graphs](https://github.com/mllam/weather-model-graphs/issues)
 
@@ -58,7 +58,7 @@ One of the challenges for users of the neural-lam codebase is that much of the d
 - **Skills**: Shell, Python
 - **Difficulty**: Medium
 - **Project length**: 175 hour
-- **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby)), Joel Oskarson ([@joeloskarsson](https://github.com/joeloskarsson))
+- **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby)), Joel Oskarsson ([@joeloskarsson](https://github.com/joeloskarsson))
 
 Related issues are: https://github.com/mllam/neural-lam/issues/61 https://github.com/mllam/neural-lam/issues/69
 
@@ -77,9 +77,9 @@ Related issues are: https://github.com/mllam/neural-lam/issues/49 https://github
 
 Neural-lam was mainly designed with regional, limited-area, forecasting in mind, integrating boundary conditions around the region. However, global weather forecasting is really just a special case of this, where the region is the whole earth and there are no boundary conditions. Still, some changes are needed in the codebase in order to make this work frictionless. The major challenge with enabling global forecasting is the need to construct a global graph for the Graph Neural Network models to work on. There are multiple options for this, including writing code for such graph-generation ourselves or building in a connection to suitable third-party libraries.
 
-- **Skills**: Python, PyTorch, PyTorch Geometric and [xarray](xarray.pydata.org) are highly beneficial
+- **Skills**: Python, PyTorch, PyTorch Geometric and [xarray](https://xarray.pydata.org) are highly beneficial
 - **Difficulty**: Medium
 - **Project length**: 175 hour
-- **Potential mentors**: Joel Oskarson ([@joeloskarsson](https://github.com/joeloskarsson)), Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby))
+- **Potential mentors**: Joel Oskarsson ([@joeloskarsson](https://github.com/joeloskarsson)), Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Leif Denby ([@leifdenby](https://github.com/leifdenby))
 
 Related issues are: https://github.com/mllam/neural-lam/issues/63
