@@ -21,7 +21,7 @@ If you plan to become a GSoC contributor, we encourage you to
 # Writing the Proposal
 **Deadline to upload proposal at https://summerofcode.withgoogle.com/ is [March 31 18:00 UTC](https://developers.google.com/open-source/gsoc/timeline#march_31_-_1800_utc)!**
 
-- Select a project idea (see below) and write a detailed proposal (in advance!). Please use [this template](https://github.com/python-gsoc/python-gsoc.github.io/blob/master/ApplicationTemplate.md) as a starting point (you can leave out the sub-org part), as well as the [GSoC guide](https://google.github.io/gsocguides/student/writing-a-proposal).
+- Select a project idea (see below) and write a detailed proposal (in advance!). Please use [this template](https://github.com/mllam/neural-lam/wiki/GSoC-proposal-template) as a starting point, and check out the [GSoC guide](https://google.github.io/gsocguides/student/writing-a-proposal).
 - Plan your prepwork for the community bonding period (eg. a Proof-Of-Concept)
 - Define milestones for each evaluation phase (i.e. Prototype, Pilot / Final Demo)
 - Plan you weekly work & deliverables (tasking out: high-level goals for each milestone)
