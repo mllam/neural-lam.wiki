@@ -1,30 +1,27 @@
 (adapted from https://github.com/python-gsoc/python-gsoc.github.io/blob/main/ApplicationTemplate.md)
 
-An ideal application will contain 5 things:
-1. A **descriptive title** including the name of the **sub-org** you want to work with (if this is missing, your application may be rejected!)
+An ideal application will contain:
+1. A **descriptive title**
 2. **Information about you**, including contact information.
-3. Link to a **code contribution** you have made to your organization. (Usually this is a link to a pull request.)
 4. Information about your **proposed project**. This should be fairly detailed and include a **timeline**.
 5. Information about **other commitments** that might affect your ability to work during the GSoC period. (exams, classes, holidays, other jobs, weddings, etc.) We can work around a lot of things, but it helps to know in advance.
 
 Sample Application Template:
-# Sub-org name: The thing I want to do this summer
-
-**Note**: Make sure to include the sub-org name in the title both in Google's system and in your document.
+# Title
 
 ## About me
-1. Name (and nicknames like your github and irc usernames)
+1. Name (and nicknames like your github and slack usernames)
 2. University / program / year / expected graduation date
-3. Contact info (email, phone, etc.)
+3. Contact info (email, etc.)
 4. Time zone
 5. Link to a resume (if you want)
 
-## Code contribution
-* Link to a pull request or code sample goes here.
-  * Ideally this should be code submitted to your chosen sub-org as a pull request or patch.
-  * It must represent your own work, although you can have help from developers to improve it.
-  * It must be publicly visible to your mentors and org admins.
-  * You can link more than one if you want.
+## Community engagement
+Ways that you have engaged with the mllam community so far. This can include:
+* Contributions to discussions on slack, PRs, issues.
+* Help reviewing PRs
+* Code contributions
+We particularly look for examples showcasing your ability to work collaboratively in the open source project and showing genuine interest in the technical design of the software.
 
 ## Project information
 1. Sub-org name
