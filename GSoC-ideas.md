@@ -15,8 +15,13 @@ If you plan to become a GSoC contributor, we encourage you to
 * Join the `GSoC` slack channel at https://kutt.to/mllam and start engaging with the community. Specifically check out the #gsoc and #gsoc-project1/2/3/4 channels.
 * Look through the current list of PRs and issues and see if there is something you can help out with to get familiar with the project.
   * Note that this help can take many forms, including joining in discussions, reviewing existing PRs and contributing new solutions.
-  * Try to avoid opening duplicate PRs, instead helping out in the existing PR by proposing improvements.
-  * If you want to start working on fixing an open issue, make sure to comment on the issue and request to be assigned to it. That way we can make sure only one person is working on each issue. If we do not see any progress within 7 days (e.g. by opening a PR and actively engage in the conversation) we might re-assign the issue again. Make sure to use our PR template.
+  * For selecting GSoC proposals, we do not care about how many PRs you have submitted/merged. There is no hard requirement on having previously contributed code. We are looking for genuine engagement and interest, and quality over quantity.
+
+## Guidelines for code contributions
+* Try to avoid opening duplicate PRs, instead helping out in the existing PR by proposing improvements.
+* If you want to start working on fixing an open issue, make sure to comment on the issue and request to be assigned to it. That way we can make sure only one person is working on each issue. Don't open a PR before there is some agreement in the issue that the change is good and that the proposed solution is suitable.
+* If we do not see any progress within 7 days of being assigned an issue (e.g. by opening a PR and actively engage in the conversation) we might re-assign the issue again. 
+* Make sure to always use our PR template and follow the instructions in there.
 
 # Writing the Proposal
 **Deadline to upload proposal at https://summerofcode.withgoogle.com/ is [March 31 18:00 UTC](https://developers.google.com/open-source/gsoc/timeline#march_31_-_1800_utc)!**
