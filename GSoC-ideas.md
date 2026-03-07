@@ -12,11 +12,11 @@ We generally allow the use of AI tools to write, edit and review source code, bu
 
 # Getting started
 If you plan to become a GSoC contributor, we encourage you to
-* contact us early to show your interest in a project idea (join e.g. the `GSoC` slack channel at https://kutt.to/mllam)
-* look through the current list of issues and identify one that you want to solve to get familiar with the project. You likely want to choose one that is marked as good-first-issue
-* comment on the issue and request to be assigned to the issue so that we can make sure only one person is working on each issue. If we do not see any progress within 7 days (e.g. by opening a PR and actively engage in the conversation) we might re-assign the issue again.
-* open a pull request and discuss your contributions with the maintainers
-
+* Join the `GSoC` slack channel at https://kutt.to/mllam and start engaging with the community. Specifically check out the #gsoc and #gsoc-project1/2/3/4 channels.
+* Look through the current list of PRs and issues and see if there is something you can help out with to get familiar with the project.
+  * Note that this help can take many forms, including joining in discussions, reviewing existing PRs and contributing new solutions.
+  * Try to avoid opening duplicate PRs, instead helping out in the existing PR by proposing improvements.
+  * If you want to start working on fixing an open issue, make sure to comment on the issue and request to be assigned to it. That way we can make sure only one person is working on each issue. If we do not see any progress within 7 days (e.g. by opening a PR and actively engage in the conversation) we might re-assign the issue again. Make sure to use our PR template.
 
 # Writing the Proposal
 **Deadline to upload proposal at https://summerofcode.withgoogle.com/ is [March 31 18:00 UTC](https://developers.google.com/open-source/gsoc/timeline#march_31_-_1800_utc)!**
@@ -26,8 +26,9 @@ If you plan to become a GSoC contributor, we encourage you to
 - Define milestones for each evaluation phase (i.e. Prototype, Pilot / Final Demo)
 - Plan you weekly work & deliverables (tasking out: high-level goals for each milestone)
 - Describe the acceptance criteria ("Minimum Viable Product" of each phase)
-- Share an early draft and discuss your approach in the group with mentors. We are here to help! Do not forget to submit your application to the [Google system](https://summerofcode.withgoogle.com/) when ready, some days before the deadline (the server can be overloaded at last minute).
-  - If you share a draft in a google doc with the mentors for feedback, please make sure to use a link that gives comment-permissions. That way feedback can be put directly in the document.
+- Share an early draft and discuss your approach in the group with mentors. We are here to help! 
+  - To get feedback on such a draft, please submit a link to a google doc with comment permissions in [this form](https://docs.google.com/forms/d/e/1FAIpQLSciGrfW9Q-NptrD5d4GREqQdsV___1WOzMBywKj8NCbM901fA/viewform?usp=sharing&ouid=106814839361720537667).
+  - Do not forget to submit your application to the [Google system](https://summerofcode.withgoogle.com/) when ready, some days before the deadline (the server can be overloaded at last minute).
 
 # Project ideas
 
